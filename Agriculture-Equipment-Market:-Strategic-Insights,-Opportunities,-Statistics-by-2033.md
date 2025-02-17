@@ -1,31 +1,7 @@
 <h2>Agriculture Equipment Market: Strategic Insights, Opportunities, Statistics by&nbsp;2033</h2>
 <p>The Global Agriculture Equipment Market Report presents an in-depth analysis, merging qualitative and quantitative insights to provide a holistic understanding of the market's dynamics. The report evaluates growth drivers, challenges, and constraints while forecasting revenue trends across key segments. It offers both historical and projected data, giving stakeholders a clear view of market trends and future potential.</p>
 <p>This report dives into the competitive landscape, featuring key market players, including their marketing strategies, revenue shares, recent advancements, and roles in shaping the industry. The report details major players' profiles and includes information on mergers and acquisitions, industry concentration ratios, and new trends influenced by COVID-19 and global regional conflicts. Such insights help readers understand competitors' positioning and provide strategies for market entry and expansion.</p>
-<p>According to&nbsp;<strong>Straits Research</strong>, the global Agriculture Equipment Market size was valued at&nbsp;<strong>USD 179.</strong></p>
-<ol>
-<li>By Product
-<ol>
-<li>Tractor</li>
-<li>Harvesters</li>
-<li>Planting Equipment</li>
-<li>Irrigation and Crop Processing Equipment</li>
-<li>Spraying Equipment</li>
-<li>Hay and Forage Equipment</li>
-<li>Others</li>
-</ol>
-</li>
-<li>By Application
-<ol>
-<li>Land Development and Seed Bed Preparation</li>
-<li>Sowing and Planting</li>
-<li>Weed Cultivation</li>
-<li>Plant Protection</li>
-<li>Harvesting and Threshing</li>
-<li>Post-Harvesting and Agro Processing</li>
-</ol>
-</li>
-</ol>
-<p><strong>Billion</strong>&nbsp;in&nbsp;<strong>2024</strong>. It is projected&nbsp;to grow from&nbsp;<strong>USD 189.06 Billion</strong>&nbsp;in&nbsp;<strong>2025</strong>&nbsp;to&nbsp;<strong>USD 281.46 Billion</strong>&nbsp;by&nbsp;<strong>2033</strong>, with a projected CAGR of&nbsp;<strong>5.1%</strong>&nbsp;over the forecast period (2025&ndash;2033).</p>
+<p>According to&nbsp;<strong>Straits Research</strong>, The global Agriculture Equipment Market size was valued at&nbsp;<strong>USD 179.88 billion in 2024</strong>&nbsp;and is projected to reach from&nbsp;<strong>USD 189.06 billion in 2025</strong>&nbsp;to&nbsp;<strong>USD 281.46 billion by 2033</strong>, growing at a&nbsp;<strong>CAGR of 5.1%</strong>&nbsp;during the forecast period (2025-2033).</p>
 <h2>Agriculture Equipment Market Insight Values:</h2>
 <table>
 <tbody>
