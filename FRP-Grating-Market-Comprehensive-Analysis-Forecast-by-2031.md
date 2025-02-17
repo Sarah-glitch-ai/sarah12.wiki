@@ -86,6 +86,5 @@
 <p><strong>Contact Us:</strong></p>
 <ul>
 <li><strong>Email</strong>: <a href="mailto:sales@straitsresearch.com">sales@straitsresearch.com</a></li>
-<li><strong>Address</strong>: 825 3rd Avenue, New York, NY, USA, 10022</li>
 <li><strong>Phone</strong>: +1 646 905 0080 (U.S.), +91 8087085354 (India), +44 203 695 0070 (U.K.)</li>
 </ul>
